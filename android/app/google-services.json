@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "736781134915",
+    "project_id": "ev--fleet-monitoring-system",
+    "storage_bucket": "ev--fleet-monitoring-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:736781134915:android:e57da9bf85303c70f0f8f6",
+        "android_client_info": {
+          "package_name": "com.example.ev_fleet_monitoring"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "736781134915-glnn7osd2j5i18to5fn0u86oheromvc7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtrj90wPqaRgYn7h5jZT4iwFjh_krUP64"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "736781134915-glnn7osd2j5i18to5fn0u86oheromvc7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
