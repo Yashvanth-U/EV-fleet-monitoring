@@ -1,4 +1,4 @@
-# 🚗 AI-Driven IoT-Based EV Fleet Monitoring and Battery Management System for EV Logistics Route Optimization
+#  AI-Driven IoT-Based EV Fleet Monitoring and Battery Management System for EV Logistics Route Optimization
 
 <p align="center">
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 📌 1. Project Overview
+##  1. Project Overview
 
 The **AI-Driven IoT-Based EV Fleet Monitoring and Battery Management System** is an IoT-based solution developed to monitor electric vehicle operating conditions and support efficient fleet management.
 
@@ -18,7 +18,7 @@ A Flutter-based application provides a centralized dashboard for visualizing veh
 
 The system aims to improve vehicle monitoring, support energy-aware decision-making and provide a foundation for intelligent EV logistics management.
 
-## 🎯 2. Project Objectives
+##  2. Project Objectives
 
 - Develop an IoT-based electric vehicle monitoring system.
 - Monitor battery voltage, current and power in real time.
@@ -31,7 +31,7 @@ The system aims to improve vehicle monitoring, support energy-aware decision-mak
 - Support energy-aware vehicle range estimation.
 - Improve fleet visibility and battery monitoring.
 
-## ✨ 3. Key Features
+## 3. Key Features
 
 | Feature | Description |
 |---|---|
