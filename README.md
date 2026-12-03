@@ -1,193 +1,334 @@
-# AI-Driven IoT-Based EV Fleet Monitoring and Battery Management System
+# AI-Driven IoT-Based EV Fleet Monitoring and Battery Management System for EV Logistics Route Optimization
 
-\<p align="center">   \*\*An IoT-Based Solution for Intelligent Electric Vehicle Fleet Monitoring\*\* \</p>
+## 🚗 Project Overview
 
-\<p align="center">   Flutter · Dart · ESP32 · Firebase · IoT · Embedded Systems \</p>
+The **AI-Driven IoT-Based EV Fleet Monitoring and Battery Management System** is an IoT-based prototype designed to monitor electric vehicle parameters and provide centralized fleet management through a Flutter-based dashboard.
 
----
+The system integrates an ESP32 microcontroller with multiple sensors to collect battery voltage, current, power, temperature, vehicle load and GPS location. The collected data is transmitted through Wi-Fi to Firebase Cloud Firestore, where it can be accessed and visualized through the Flutter application.
 
-## 1. Project Overview
+The platform provides fleet monitoring, battery status visualization, vehicle tracking, load monitoring, alerts, route planning and energy-aware range estimation.
 
-The **AI-Driven IoT-Based EV Fleet Monitoring and Battery Management System** is an IoT-enabled engineering project designed to improve electric vehicle monitoring, battery performance tracking and fleet management operations.
+## 🎯 Objectives
 
-The system integrates an ESP32 microcontroller, multiple sensors, GPS tracking, wireless communication and a Flutter-based application to collect, process and visualize important vehicle parameters.
+- Monitor EV battery voltage, current and power in real time.
+- Measure battery temperature using multiple temperature sensors.
+- Track vehicle location and speed using GPS.
+- Monitor vehicle payload using a load cell.
+- Store vehicle telemetry in Firebase Cloud Firestore.
+- Develop a centralized Flutter-based fleet monitoring dashboard.
+- Support route planning and charging-station information.
+- Estimate vehicle range based on operating conditions.
 
-It provides a unified monitoring platform for battery voltage, current, temperature, vehicle load, GPS location and estimated driving range, supporting more informed EV fleet operations.
+## ✨ Key Features
 
-## 2. Problem Statement
+- **Battery Monitoring:** Voltage, current, power and battery status monitoring.
+- **Temperature Monitoring:** Multiple DS18B20 sensors for temperature measurement.
+- **Live GPS Tracking:** Vehicle location using NEO-6M GPS.
+- **Load Monitoring:** Payload measurement using a load cell and HX711.
+- **Cloud Integration:** Real-time data storage using Firebase.
+- **Fleet Dashboard:** Centralized visualization of vehicle information.
+- **Route Planning:** Destination-based route information and distance estimation.
+- **Charging Information:** Charging-station information through map integration.
+- **Range Estimation:** Energy-aware range estimation using vehicle operating parameters.
+- **Alerts:** Visibility of vehicle and battery-related warnings.
 
-Electric vehicle fleet operators face challenges in monitoring battery conditions, tracking vehicle locations, understanding energy consumption and managing vehicle performance.
+## 🏗️ System Architecture
 
-A centralized monitoring solution is needed to collect vehicle data, improve visibility of battery conditions and support efficient fleet operations.
+The proposed system follows a sensor-to-cloud-to-dashboard architecture.
 
-## 3. Proposed Solution
+### System Workflow
 
-The proposed system combines embedded hardware, IoT communication and mobile application development to provide an integrated EV monitoring platform.
+1. Sensors collect battery, temperature, load and location information.
+2. ESP32 processes the sensor readings.
+3. Wi-Fi connectivity transfers the collected information to Firebase.
+4. Firebase Cloud Firestore stores the vehicle information.
+5. The Flutter application retrieves the cloud data.
+6. The dashboard displays vehicle parameters, fleet status and monitoring information.
+7. Route and charging information support logistics-related decisions.
 
-- Sensor-based vehicle parameter collection.
-- Battery voltage, current and temperature monitoring.
-- GPS-based vehicle tracking.
-- Vehicle load measurement.
-- Battery State of Charge (SOC) estimation.
-- EV range estimation.
-- Centralized Flutter dashboard.
-- Firebase-based data integration.
+### Architecture
 
-## 4. Key Features
+**Vehicle Sensors → ESP32 Controller → Wi-Fi → Firebase Cloud Firestore → Flutter Dashboard → Fleet User**
 
-| Feature            | Description                                 |
-| ------------------ | ------------------------------------------- |
-| Battery Monitoring | Voltage, current and temperature monitoring |
-| SOC Estimation     | Battery charge-level estimation             |
-| GPS Tracking       | Vehicle location monitoring                 |
-| Load Monitoring    | Load measurement using HX711                |
-| Range Estimation   | Estimated driving range                     |
-| Fleet Dashboard    | Centralized vehicle monitoring              |
-| Cloud Integration  | Firebase connectivity                       |
-| Route Optimization | Support for intelligent route planning      |
-| Alerts             | Vehicle and battery status notifications    |
+## 🔧 Hardware Requirements
 
-## 5. Technology Stack
+| Component | Purpose |
+|---|---|
+| ESP32 DevKit V1 | Main microcontroller |
+| INA219 | Battery voltage and current measurement |
+| 3 × 18650 Li-ion cells | Battery pack |
+| 3S BMS | Battery protection |
+| DS18B20 (4 sensors) | Temperature monitoring |
+| NEO-6M GPS | Location and speed tracking |
+| Load Cell (10 kg) | Payload measurement |
+| HX711 | Load cell signal amplification |
+| DC Motor | Motor demonstration |
+| Buck Converter | Voltage regulation |
+| Connecting Wires | Hardware interfacing |
 
-**Hardware**
+## 💻 Software Requirements
 
-- ESP32 Microcontroller
-- INA219 Voltage and Current Sensor
-- DS18B20 Temperature Sensors
-- NEO-6M GPS Module
-- SIM800L GSM Module
-- HX711 Load Cell Amplifier
-- Load Cell
-- 18650 Lithium-Ion Battery Pack
-- 3S Battery Management System
+| Software / Platform | Purpose |
+|---|---|
+| Arduino IDE | ESP32 firmware development |
+| Flutter | Dashboard development |
+| Dart | Application programming |
+| Firebase | Cloud backend |
+| Cloud Firestore | Vehicle data storage |
+| Visual Studio Code | Application development |
+| OpenStreetMap | Map visualization |
+| OpenRouteService | Route information, where configured |
+| Open Charge Map | Charging-station information |
 
-**Software and Tools**
+## 📡 Embedded System and Sensor Integration
 
-- Flutter and Dart
-- Firebase
-- Embedded C/C++
-- Python
-- Arduino IDE
-- Visual Studio Code
-- Git and GitHub
+The ESP32 acts as the central controller and collects data from the connected sensors.
 
-## 6. System Architecture
+The firmware uses the following libraries:
 
-The system consists of four main layers:
+- `WiFi.h` – Wi-Fi connectivity.
+- `WiFiClientSecure.h` – Secure network communication.
+- `FirebaseClient.h` – Firebase communication.
+- `Wire.h` – I2C communication.
+- `Adafruit_INA219.h` – Battery monitoring.
+- `OneWire.h` – OneWire communication.
+- `DallasTemperature.h` – DS18B20 temperature sensing.
+- `HX711.h` – Load cell interfacing.
+- `TinyGPS++.h` – GPS data processing.
 
-1. **Sensing Layer:** Collects battery, temperature, GPS and load information.
-2. **Processing Layer:** ESP32 processes the data received from connected sensors.
-3. **Communication Layer:** Transfers relevant information through available wireless connectivity to the backend.
-4. **Application Layer:** Flutter dashboard presents vehicle information and monitoring results.
+### Parameters Monitored
 
-## 7. Hardware and Software Implementation
+| Parameter | Sensor / Module |
+|---|---|
+| Battery Voltage | INA219 |
+| Battery Current | INA219 |
+| Battery Power | INA219 |
+| Temperature | DS18B20 |
+| Vehicle Load | Load Cell + HX711 |
+| Latitude and Longitude | NEO-6M GPS |
+| GPS Speed | NEO-6M GPS |
 
-The hardware prototype integrates the ESP32 with battery monitoring sensors, temperature sensors, GPS and load measurement modules.
+## 🔋 Battery Management
 
-The software application is developed using Flutter and Dart. Firebase provides backend integration, while the dashboard presents vehicle information through dedicated monitoring screens.
+The prototype uses a three-cell lithium-ion battery pack with a 3S Battery Management System.
 
-## 8. Project Modules
+The INA219 sensor measures battery voltage and current, allowing the system to calculate electrical power.
 
-- Vehicle Monitoring Module
-- Battery Monitoring and Management Module
-- GPS Tracking Module
-- Load Monitoring Module
-- Wireless Communication Module
-- Smart Charging Management Module
-- EV Range Estimation Module
-- Route Optimization Module
-- Fleet Dashboard Module
+The dashboard presents battery-related information, including voltage, current, power, temperature and estimated battery status.
 
-## 9. Application Screenshots
+The BMS provides battery protection functions according to its supported specifications.
 
-Actual application screenshots will be included here.
+## 🌡️ Temperature Monitoring
 
-Planned screenshots:
+Four DS18B20 temperature sensors are used to monitor temperature at different measurement points.
 
-- Main Fleet Dashboard
-- Battery Monitoring
-- GPS and Route Optimization
-- Analytics and Performance
-- Charging Management
-- Load Monitoring
+The ESP32 collects the readings and transfers them to Firebase for visualization in the battery monitoring dashboard.
 
-## 10. Repository Structure
+## 📍 GPS-Based Vehicle Tracking
 
-```text
-EV-fleet-monitoring/
-│
-├── android/
-├── ios/
-├── lib/
-│   ├── models/
-│   ├── screens/
-│   ├── services/
-│   ├── widgets/
-│   ├── firebase_options.dart
-│   └── main.dart
-│
-├── linux/
-├── macos/
-├── test/
-├── web/
-├── windows/
-│
-├── firebase.json
-├── pubspec.yaml
-├── pubspec.lock
-├── .gitignore
-└── README.md
-```
+The NEO-6M GPS module provides:
 
-## 11. Installation and Execution
+- Latitude
+- Longitude
+- Vehicle speed
+- GPS positioning information
 
-### Prerequisites
+The ESP32 processes the GPS information and uploads the vehicle location to Firebase.
 
-- Flutter SDK
-- Dart SDK
-- Visual Studio Code
-- Firebase configuration
+The Flutter application uses the stored location information for vehicle tracking and map visualization.
 
-### Clone the Repository
+## ⚖️ Load Monitoring
 
-```bash
-git clone https://github.com/Yashvanth-U/EV-fleet-monitoring.git
-```
+A 10 kg load cell connected through the HX711 amplifier measures the vehicle payload.
 
-### Open the Project
+The ESP32 reads the load measurement and transfers the value to Firebase.
 
-```bash
-cd EV-fleet-monitoring
-```
+Payload information can be considered in energy consumption and range estimation.
 
-### Install Dependencies
+## ☁️ Firebase Integration
+
+Firebase Cloud Firestore is used as the cloud database for storing vehicle telemetry.
+
+The ESP32 uploads vehicle information, while the Flutter application retrieves the stored information for dashboard visualization.
+
+### Firestore Structure
+
+**Collection:** `vehicles`
+
+**Document:** `EV-01`
+
+The vehicle document contains fields such as:
+
+| Field | Description |
+|---|---|
+| vehicleID | Vehicle identification |
+| voltage | Battery voltage |
+| current | Battery current |
+| power | Electrical power |
+| temperature1 | Temperature sensor 1 |
+| temperature2 | Temperature sensor 2 |
+| temperature3 | Temperature sensor 3 |
+| temperature4 | Temperature sensor 4 |
+| load | Vehicle payload |
+| latitude | GPS latitude |
+| longitude | GPS longitude |
+| speed | Vehicle speed |
+| status | Vehicle status |
+| plannedRouteDestination | Planned destination |
+| plannedRouteDistanceKm | Planned route distance |
+| plannedRouteDurationMinutes | Estimated route duration |
+
+Additional fields may be included according to the application implementation.
+
+## 📱 Flutter Fleet Monitoring Dashboard
+
+The Flutter application provides a centralized interface for fleet monitoring.
+
+The dashboard includes:
+
+- Fleet overview
+- Vehicle information
+- Live tracking
+- Battery monitoring
+- Load monitoring
+- Route optimization
+- Charging-station information
+- Alerts
+- Analytics
+- Settings
+
+The application connects to Firebase to retrieve vehicle information and display it through monitoring screens.
+
+## 🗺️ Route Planning and Charging Information
+
+The application includes route-planning functionality for destination-based vehicle navigation.
+
+Map-related functionality can provide route distance, estimated travel duration and charging-station information through the configured mapping services.
+
+OpenStreetMap, OpenRouteService and Open Charge Map are used as mapping and route/charging information services where configured in the application.
+
+## 📊 Range Estimation
+
+The system includes an energy-aware range estimation feature intended to consider:
+
+- Battery condition
+- Vehicle speed
+- Vehicle payload
+- Motor operating conditions
+- Route distance
+- Road gradients and terrain
+
+The estimated range is intended to support vehicle operation and route-planning decisions.
+
+The accuracy of the estimation depends on sensor calibration, vehicle parameters and practical road-test validation.
+
+## ⚙️ Installation and Setup
+
+### 1. ESP32 Firmware Setup
+
+1. Install Arduino IDE.
+2. Install the ESP32 board package.
+3. Install the required sensor and Firebase libraries.
+4. Open the project firmware file.
+5. Configure Wi-Fi and Firebase connection details.
+6. Select the appropriate ESP32 development board and COM port.
+7. Upload the firmware.
+8. Open Serial Monitor to inspect sensor readings.
+
+### 2. Firebase Setup
+
+1. Create a Firebase project.
+2. Enable Cloud Firestore.
+3. Configure the required Firebase authentication method.
+4. Create the `vehicles` collection.
+5. Create the required vehicle document.
+6. Configure the ESP32 and Flutter application with the appropriate Firebase settings.
+7. Apply suitable Firestore security rules.
+
+### 3. Flutter Application Setup
+
+1. Install Flutter SDK.
+2. Install Android Studio or Visual Studio Code.
+3. Configure the Flutter development environment.
+4. Open the Flutter project directory.
+5. Install the project dependencies.
+6. Configure Firebase for the selected platform.
+7. Configure mapping service credentials where required.
+8. Run the application on the selected device.
+
+Typical Flutter commands:
 
 ```bash
 flutter pub get
-```
-
-### Run the Application
-
-```bash
 flutter run
 ```
 
-## 12. Future Enhancements
+For Chrome:
 
-- AI-based route optimization using real-time traffic and road conditions.
-- Predictive battery health analysis.
-- Improved range prediction based on speed, load and terrain.
-- Intelligent charging management.
-- Advanced fleet analytics and reporting.
+```bash
+flutter run -d chrome
+```
 
-## 13. Project Domain
+**Note:** These are standard Flutter commands. Exact platform configuration depends on the project's source files.
 
-Internet of Things (IoT) | Electric Vehicles | Embedded Systems | Battery Management | Mobile Application Development | Artificial Intelligence
+## 🔐 Security Considerations
 
-## 14. Repository
+- Do not upload Wi-Fi passwords or Firebase credentials to GitHub.
+- Do not expose API keys or application passwords.
+- Use environment configuration for sensitive values.
+- Configure appropriate Firebase authentication.
+- Apply restrictive Firestore security rules.
+- Avoid committing private configuration files.
 
-**GitHub Repository:** [EV Fleet Monitoring](https://github.com/Yashvanth-U/EV-fleet-monitoring)
+## 📸 Project Demonstration
+
+The project demonstration includes:
+
+1. Hardware prototype setup.
+2. ESP32 sensor integration.
+3. Serial Monitor sensor readings.
+4. Firebase Cloud Firestore vehicle data.
+5. Flutter login interface.
+6. Fleet management dashboard.
+7. Battery monitoring interface.
+8. Vehicle tracking and route-planning screens.
+
+*Insert the corresponding original project screenshots in this section.*
+
+## 🚀 Future Enhancements
+
+- Machine-learning-based battery health prediction.
+- Improved state-of-charge estimation.
+- More accurate range prediction through road testing.
+- Advanced energy consumption analysis.
+- Intelligent charging scheduling.
+- Multi-vehicle hardware integration.
+- Improved sensor calibration.
+- Predictive maintenance and fault detection.
+- Enhanced route optimization using real-time operating data.
+
+## 👥 Project Team
+
+Department of Electronics and Communication Engineering  
+SJC Institute of Technology, Chickballapur, Karnataka, India.
+
+| Team Member |
+|---|
+| Sai Shreeja M. P. |
+| Shalini M. |
+| Varsha N. V. |
+| Yashvanth U. |
+
+## 📌 Conclusion
+
+The project demonstrates the integration of IoT hardware, embedded systems, cloud computing and mobile application development for EV fleet monitoring.
+
+By combining battery monitoring, temperature sensing, GPS tracking, payload measurement and Firebase-based cloud communication, the system provides a centralized platform for monitoring electric vehicle parameters.
+
+The Flutter dashboard brings the collected information together and supports fleet visibility, route planning and energy-aware vehicle management.
 
 ---
 
-*Developed as an engineering prototype integrating IoT hardware, embedded systems, cloud connectivity and mobile application development.*
+**Project Domain:** Internet of Things (IoT), Electric Vehicles, Embedded Systems, Cloud Computing and Fleet Management.
+
+**Institution:** SJC Institute of Technology, Chickballapur, Karnataka, India.
