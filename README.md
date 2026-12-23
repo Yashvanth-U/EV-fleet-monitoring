@@ -385,41 +385,41 @@ The troubleshooting process provided practical experience in:
 
 ## 📸 15. Project Demonstration and Screenshots
 
-The screenshots are grouped by application role and system component. Captions below match the uploaded file names and their intended content.
+The gallery follows the order of the screenshots in the project demonstration PDF: Fleet Owner Portal, EV User Portal, ESP32 firmware, Firebase Cloud Firestore and the physical prototype.
 
 ### 15.1 Fleet Owner Portal
 
 <table>
 <tr>
-<td width="50%" align="center"><b>Owner Login</b><br><img src="screenshots/owner/01_login_owner.png" width="300" alt="Fleet owner login"></td>
-<td width="50%" align="center"><b>Owner Dashboard</b><br><img src="screenshots/owner/02_owner_dashboard.png" width="300" alt="Fleet owner dashboard"></td>
+<td width="50%" align="center"><b>Owner Login</b><br><img src="screenshots/owner/01_login_owner.png" width="100%" alt="Fleet owner login"></td>
+<td width="50%" align="center"><b>Owner Dashboard</b><br><img src="screenshots/owner/02_owner_dashboard.png" width="100%" alt="Fleet owner dashboard"></td>
 </tr>
 <tr>
-<td align="center"><b>Fleet Status Overview</b><br><img src="screenshots/owner/03_owner_dashboard_fleet_status.png" width="300" alt="Fleet status overview"></td>
-<td align="center"><b>Dashboard Alerts</b><br><img src="screenshots/owner/04_owner_dashboard_alerts.png" width="300" alt="Dashboard alerts"></td>
+<td align="center"><b>Fleet Status Overview</b><br><img src="screenshots/owner/03_owner_dashboard_fleet_status.png" width="100%" alt="Fleet status overview"></td>
+<td align="center"><b>Dashboard Alerts and Route Overview</b><br><img src="screenshots/owner/04_owner_dashboard_alerts.png" width="100%" alt="Dashboard alerts and route overview"></td>
 </tr>
 <tr>
-<td align="center"><b>Vehicle Management</b><br><img src="screenshots/owner/05_vehicle_management.png" width="300" alt="Vehicle management"></td>
-<td align="center"><b>Live Vehicle Tracking</b><br><img src="screenshots/owner/06_owner_live_tracking.png" width="300" alt="Live vehicle tracking"></td>
+<td align="center"><b>Vehicle Management</b><br><img src="screenshots/owner/05_vehicle_management.png" width="100%" alt="Vehicle management"></td>
+<td align="center"><b>Live Vehicle Tracking</b><br><img src="screenshots/owner/06_owner_live_tracking.png" width="100%" alt="Owner live vehicle tracking"></td>
 </tr>
 <tr>
-<td align="center"><b>Charging Station Details</b><br><img src="screenshots/owner/07_owner_live_tracking_charger_details.png" width="300" alt="Live tracking with charger details"></td>
-<td align="center"><b>Battery Monitoring</b><br><img src="screenshots/owner/08_owner_battery_monitoring.png" width="300" alt="Battery monitoring dashboard"></td>
+<td align="center"><b>Live Tracking and Charging Station Details</b><br><img src="screenshots/owner/07_owner_live_tracking_charger_details.png" width="100%" alt="Live tracking and charging station details"></td>
+<td align="center"><b>Battery Monitoring Overview</b><br><img src="screenshots/owner/08_owner_battery_monitoring.png" width="100%" alt="Owner battery monitoring overview"></td>
 </tr>
 <tr>
-<td align="center"><b>Battery Monitoring Details</b><br><img src="screenshots/owner/09_owner_battery_monitoring_details.png" width="300" alt="Detailed battery monitoring"></td>
-<td align="center"><b>Battery Analytics</b><br><img src="screenshots/owner/10_battery_analytics.png" width="300" alt="Battery analytics"></td>
+<td align="center"><b>Battery Details and Range Estimation</b><br><img src="screenshots/owner/09_owner_battery_monitoring_details.png" width="100%" alt="Battery details and range estimation"></td>
+<td align="center"><b>Battery Analytics and Performance Graphs</b><br><img src="screenshots/owner/10_battery_analytics.png" width="100%" alt="Battery analytics and performance graphs"></td>
 </tr>
 <tr>
-<td align="center"><b>Load Monitoring</b><br><img src="screenshots/owner/11_load_monitoring.png" width="300" alt="Vehicle load monitoring"></td>
-<td align="center"><b>Route Optimization</b><br><img src="screenshots/owner/12_route_optimization.png" width="300" alt="Route optimization"></td>
+<td align="center"><b>Load Monitoring</b><br><img src="screenshots/owner/11_load_monitoring.png" width="100%" alt="Vehicle load monitoring"></td>
+<td align="center"><b>Route Optimization</b><br><img src="screenshots/owner/12_route_optimization.png" width="100%" alt="Route optimization"></td>
 </tr>
 <tr>
-<td align="center"><b>Fleet Alerts</b><br><img src="screenshots/owner/13_alerts.png" width="300" alt="Fleet alerts"></td>
-<td align="center"><b>Fleet Analytics</b><br><img src="screenshots/owner/14_analytics.png" width="300" alt="Fleet analytics"></td>
+<td align="center"><b>Fleet Alerts</b><br><img src="screenshots/owner/13_alerts.png" width="100%" alt="Fleet alerts"></td>
+<td align="center"><b>Fleet Analytics</b><br><img src="screenshots/owner/14_analytics.png" width="100%" alt="Fleet analytics"></td>
 </tr>
 <tr>
-<td align="center"><b>Owner Settings</b><br><img src="screenshots/owner/15_owner_settings.png" width="300" alt="Owner settings"></td>
+<td align="center"><b>Owner Settings</b><br><img src="screenshots/owner/15_owner_settings.png" width="100%" alt="Owner settings"></td>
 <td></td>
 </tr>
 </table>
@@ -428,16 +428,16 @@ The screenshots are grouped by application role and system component. Captions b
 
 <table>
 <tr>
-<td width="50%" align="center"><b>EV User Login</b><br><img src="screenshots/user/16_user_login.png" width="300" alt="EV user login"></td>
-<td width="50%" align="center"><b>User Dashboard and Vehicle Summary</b><br><img src="screenshots/user/17_user_dashboard.png" width="300" alt="User dashboard and vehicle summary"></td>
+<td width="50%" align="center"><b>EV User Login</b><br><img src="screenshots/user/16_user_login.png" width="100%" alt="EV user login"></td>
+<td align="center"><b>User Dashboard and Vehicle Summary</b><br><img src="screenshots/user/17_user_dashboard.png" width="100%" alt="User dashboard and vehicle summary"></td>
 </tr>
 <tr>
-<td align="center"><b>Live Vehicle Tracking</b><br><img src="screenshots/user/18_user_live_tracking.png" width="300" alt="User live vehicle tracking"></td>
-<td align="center"><b>Battery Monitoring</b><br><img src="screenshots/user/19_user_battery_monitoring.png" width="300" alt="User battery monitoring"></td>
+<td align="center"><b>Live Vehicle Tracking</b><br><img src="screenshots/user/18_user_live_tracking.png" width="100%" alt="User live vehicle tracking"></td>
+<td align="center"><b>Battery Monitoring Overview</b><br><img src="screenshots/user/19_user_battery_monitoring.png" width="100%" alt="User battery monitoring overview"></td>
 </tr>
 <tr>
-<td align="center"><b>Battery Details and Range</b><br><img src="screenshots/user/20_user_battery_details.png" width="300" alt="User battery details and range"></td>
-<td align="center"><b>Route and Charging Information</b><br><img src="screenshots/user/21_user_route_charging.png" width="300" alt="User route and charging information"></td>
+<td align="center"><b>Battery Details and Range Estimation</b><br><img src="screenshots/user/20_user_battery_details.png" width="100%" alt="User battery details and range estimation"></td>
+<td align="center"><b>Route and Charging Information</b><br><img src="screenshots/user/21_user_route_charging.png" width="100%" alt="User route and charging information"></td>
 </tr>
 </table>
 
@@ -445,8 +445,8 @@ The screenshots are grouped by application role and system component. Captions b
 
 <table>
 <tr>
-<td width="50%" align="center"><b>ESP32 Serial Monitor Readings</b><br><img src="screenshots/arduino/22_arduino_serial_monitor.png" width="300" alt="ESP32 serial monitor readings"></td>
-<td width="50%" align="center"><b>Firmware Code and Execution Output</b><br><img src="screenshots/arduino/23_arduino_code_and_output.png" width="300" alt="ESP32 firmware code and execution output"></td>
+<td width="50%" align="center"><b>ESP32 Serial Monitor Readings</b><br><img src="screenshots/arduino/22_arduino_serial_monitor.png" width="100%" alt="ESP32 serial monitor readings"></td>
+<td align="center"><b>ESP32 Firmware Code and Execution Output</b><br><img src="screenshots/arduino/23_arduino_code_and_output.png" width="100%" alt="ESP32 firmware code and execution output"></td>
 </tr>
 </table>
 
@@ -454,14 +454,16 @@ The screenshots are grouped by application role and system component. Captions b
 
 **EV-01 Sensor Data Stored in Firebase Cloud Firestore**
 
-<img src="screenshots/firebase/24_firebase_firestore.png" width="300" alt="EV-01 sensor data in Firebase Cloud Firestore">
+<p align="center">
+<img src="screenshots/firebase/24_firebase_firestore.png" width="75%" alt="EV-01 sensor data stored in Firebase Cloud Firestore">
+</p>
 
-### 15.5 Physical Prototype
+### 15.5 Physical Prototype and Complete Project Setup
 
 <table>
 <tr>
-<td width="50%" align="center"><b>EV Fleet Hardware Prototype</b><br><img src="hardware/25_hardware_prototype.png" width="300" alt="EV Fleet hardware prototype"></td>
-<td width="50%" align="center"><b>Complete Project Setup</b><br><img src="hardware/26_complete_project_setup.png" width="300" alt="Complete EV Fleet project setup"></td>
+<td width="50%" align="center"><b>EV Fleet Hardware Prototype</b><br><img src="hardware/25_hardware_prototype.png" width="100%" alt="EV Fleet hardware prototype"></td>
+<td align="center"><b>Complete Project Setup</b><br><img src="hardware/26_complete_project_setup.png" width="100%" alt="Complete EV Fleet project setup with laptop and prototype"></td>
 </tr>
 </table>
 
