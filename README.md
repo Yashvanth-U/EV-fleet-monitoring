@@ -385,7 +385,126 @@ The troubleshooting process provided practical experience in:
 
 ## 📸 15. Project Demonstration and Screenshots
 
-The project screenshot gallery is being reorganized. The previous image files have been removed to avoid mismatched captions and screenshots. The corrected owner portal, user portal, ESP32, Firebase and hardware images will be added here after the new upload is completed.
+The following images document the owner portal, EV user portal, ESP32 firmware, Firebase Cloud Firestore and physical prototype. The gallery uses the uploaded image filenames directly.
+
+
+### 15.1 Owner Portal
+
+**Owner portal login**
+
+![Owner portal login](01_owner_login.png)
+
+**Owner dashboard overview**
+
+![Owner dashboard overview](02_owner_dashboard_overview.png)
+
+**Fleet status**
+
+![Fleet status](03_owner_dashboard_fleet_status.png)
+
+**Dashboard route and alerts**
+
+![Dashboard route and alerts](04_owner_dashboard_route_and_alerts.png)
+
+**Vehicle management**
+
+![Vehicle management](05_vehicle_management.png)
+
+**Live vehicle tracking and charging-station view**
+
+![Live vehicle tracking and charging-station view](06_owner_live_vehicle_tracking.png)
+
+**Battery monitoring details**
+
+![Battery monitoring details](07_owner_live_tracking_charging_station_details.png)
+
+**Battery monitoring overview**
+
+![Battery monitoring overview](08_owner_battery_monitoring_overview.png)
+
+**Battery details and range estimation**
+
+![Battery details and range estimation](09_owner_battery_details_and_range_estimation.png)
+
+**Load monitoring**
+
+![Load monitoring](10_owner_battery_analytics_performance_graphs.png)
+
+**Route optimization**
+
+![Route optimization](11_owner_load_monitoring.png)
+
+**Fleet alerts**
+
+![Fleet alerts](12_owner_route_optimization.png)
+
+**Fleet analytics**
+
+![Fleet analytics](13_owner_fleet_alerts_overview.png)
+
+**Owner settings**
+
+![Owner settings](14_owner_fleet_alert_details.png)
+
+**Owner portal additional analytics view**
+
+![Owner portal additional analytics view](15_owner_fleet_analytics.png)
+
+**Owner settings screen**
+
+![Owner settings screen](16_owner_settings.png)
+
+### 15.2 EV User Portal
+
+**EV user login**
+
+![EV user login](17_user_login.png)
+
+**User dashboard and vehicle summary**
+
+![User dashboard and vehicle summary](18_user_dashboard_vehicle_summary.png)
+
+**User live vehicle tracking**
+
+![User live vehicle tracking](19_user_live_vehicle_tracking.png)
+
+**User battery monitoring**
+
+![User battery monitoring](20_user_battery_monitoring_overview.png)
+
+**User battery details and range**
+
+![User battery details and range](21_user_battery_details_and_range.png)
+
+**User route and charging information**
+
+![User route and charging information](22_user_route_and_charging_information.png)
+
+### 15.3 ESP32 Firmware and Serial Output
+
+**ESP32 firmware serial monitor readings**
+
+![ESP32 firmware serial monitor readings](23_esp32_serial_monitor_readings.png)
+
+**Firmware code and execution output**
+
+![Firmware code and execution output](24_esp32_firmware_code_and_output.png)
+
+### 15.4 Firebase Cloud Firestore
+
+**EV-01 sensor data stored in Firebase Cloud Firestore**
+
+![EV-01 sensor data stored in Firebase Cloud Firestore](25_firebase_firestore_sensor_data.png)
+
+### 15.5 Physical Prototype and Complete Project Setup
+
+**EV fleet hardware prototype**
+
+![EV fleet hardware prototype](26_ev_fleet_hardware_prototype.png)
+
+**Complete project setup**
+
+![Complete project setup](27_complete_project_setup.png)
 
 ## ⚙️ 16. Installation and Execution
 
@@ -459,28 +578,21 @@ Configure Firebase and mapping credentials before running the application.
 
 ## 📁 18. Repository Structure
 
-The repository currently uses the following main folders:
+The repository contains the Flutter application source, supporting documentation and the project demonstration images.
 
 ```text
 EV-fleet-monitoring/
 ├── android/
-├── assets/
 ├── docs/
-├── hardware/
-│   ├── 25_hardware_prototype.png
-│   └── 26_complete_project_setup.png
 ├── ios/
 ├── lib/                 # Flutter application source
 ├── linux/
 ├── macos/
-├── screenshots/
-│   ├── arduino/
-│   ├── firebase/
-│   ├── owner/
-│   └── user/
 ├── test/
 ├── web/
 ├── windows/
+├── 01_owner_login.png
+├── ...                  # Remaining numbered project images (01–27)
 ├── pubspec.yaml
 ├── firebase.json
 └── README.md
