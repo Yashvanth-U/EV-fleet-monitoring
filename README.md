@@ -443,11 +443,15 @@ The gallery is arranged in compact two-column rows. Captions have been matched t
 
 ### 15.3 ESP32 Firmware and Serial Output
 
-<p align="center"><b>ESP32 Serial Monitor – Sensor Readings and Firmware Output</b><br><img src="screenshots/arduino/22_arduino_serial_monitor.png" width="480" alt="ESP32 serial monitor readings"></p>
+**ESP32 Serial Monitor – Sensor Readings and Firmware Output**
+
+<img src="screenshots/arduino/22_arduino_serial_monitor.png" width="360" alt="ESP32 serial monitor readings">
 
 ### 15.4 Firebase Cloud Firestore
 
-<p align="center"><b>Firebase Cloud Firestore – EV-01 Data Sheet</b><br><img src="screenshots/arduino/23_arduino_code_and_output.png" width="480" alt="Firebase Cloud Firestore EV-01 data sheet"></p>
+**Firebase Cloud Firestore – EV-01 Data Sheet**
+
+<img src="screenshots/arduino/23_arduino_code_and_output.png" width="360" alt="Firebase Cloud Firestore EV-01 data sheet">
 
 ### 15.5 Physical Prototype
 
