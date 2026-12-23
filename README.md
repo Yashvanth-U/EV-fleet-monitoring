@@ -445,25 +445,21 @@ The gallery is arranged in compact two-column rows. Captions have been matched t
 
 <table>
 <tr>
-<td width="50%" align="center"><b>Arduino Serial Monitor / Firmware Output</b><br><img src="screenshots/arduino/22_arduino_serial_monitor.png" width="340" alt="Arduino serial monitor and firmware output"></td>
-<td align="center"><b>Code and Configuration Screen</b><br><img src="screenshots/user/21_user_route_charging.png" width="340" alt="Code and configuration screen"></td>
-</tr>
-<tr>
-<td align="center"><b>Additional Code / Database View</b><br><img src="screenshots/arduino/23_arduino_code_and_output.png" width="340" alt="Additional code or database view"></td>
-<td></td>
+<td width="50%" align="center"><b>ESP32 Firmware – Serial Monitor Readings</b><br><img src="screenshots/arduino/22_arduino_serial_monitor.png" width="340" alt="ESP32 serial monitor readings"></td>
+<td width="50%" align="center"><b>Firmware Code and Execution Output</b><br><img src="screenshots/arduino/23_arduino_code_and_output.png" width="340" alt="Firmware code and execution output"></td>
 </tr>
 </table>
 
 ### 15.4 Firebase Cloud Firestore
 
-<p align="center"><b>EV-01 Data Stored in Firebase Firestore</b><br><img src="screenshots/firebase/24_firebase_firestore.png" width="560" alt="Firebase Firestore EV-01 data"></p>
+<p align="center"><b>EV-01 Sensor Data in Firebase Cloud Firestore</b><br><img src="screenshots/firebase/24_firebase_firestore.png" width="480" alt="EV-01 data stored in Firebase Cloud Firestore"></p>
 
 ### 15.5 Physical Prototype
 
 <table>
 <tr>
-<td width="50%" align="center"><b>EV Fleet Hardware Prototype</b><br><img src="hardware/25_hardware_prototype.png" width="360" alt="EV Fleet hardware prototype"></td>
-<td width="50%" align="center"><b>Complete Project Setup</b><br><img src="hardware/26_complete_project_setup.png" width="360" alt="Complete project setup"></td>
+<td width="50%" align="center"><b>EV Fleet Hardware Prototype</b><br><img src="hardware/25_hardware_prototype.png" width="340" alt="EV Fleet hardware prototype"></td>
+<td width="50%" align="center"><b>Complete Project Setup</b><br><img src="hardware/26_complete_project_setup.png" width="340" alt="Complete EV Fleet project setup"></td>
 </tr>
 </table>
 
