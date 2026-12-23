@@ -383,128 +383,22 @@ The troubleshooting process provided practical experience in:
 - Never connect battery voltage directly to ESP32 GPIO pins.
 - Verify polarity and voltage before powering the circuit.
 
-## 📸 15. Project Demonstration and Screenshots
+## 📸 15. Project Gallery
 
-The following images document the owner portal, EV user portal, ESP32 firmware, Firebase Cloud Firestore and physical prototype. The gallery uses the uploaded image filenames directly.
+The complete project demonstration is presented below in one gallery, covering the owner portal, user portal, ESP32 firmware, Firebase database and physical prototype.
 
+| Owner portal and monitoring | User portal | Hardware, firmware and cloud |
+|---|---|---|
+| **Owner portal login**<br>![Owner portal login](01_owner_login.png) | **Owner dashboard**<br>![Owner dashboard](02_owner_dashboard_overview.png) | **Fleet status**<br>![Fleet status](03_owner_dashboard_fleet_status.png) |
+| **Dashboard route and alerts**<br>![Dashboard route and alerts](04_owner_dashboard_route_and_alerts.png) | **Vehicle management**<br>![Vehicle management](05_vehicle_management.png) | **Owner live vehicle tracking**<br>![Owner live vehicle tracking](06_owner_live_vehicle_tracking.png) |
+| **Live tracking and charging-station details**<br>![Live tracking and charging-station details](07_owner_live_tracking_charging_station_details.png) | **Battery monitoring overview**<br>![Battery monitoring overview](08_owner_battery_monitoring_overview.png) | **Battery details and range estimation**<br>![Battery details and range estimation](09_owner_battery_details_and_range_estimation.png) |
+| **Battery analytics and performance graphs**<br>![Battery analytics and performance graphs](10_owner_battery_analytics_performance_graphs.png) | **Load monitoring**<br>![Load monitoring](11_owner_load_monitoring.png) | **Route optimization**<br>![Route optimization](12_owner_route_optimization.png) |
+| **Fleet alerts overview**<br>![Fleet alerts overview](13_owner_fleet_alerts_overview.png) | **Fleet alert details**<br>![Fleet alert details](14_owner_fleet_alert_details.png) | **Fleet analytics**<br>![Fleet analytics](15_owner_fleet_analytics.png) |
+| **Owner settings**<br>![Owner settings](16_owner_settings.png) | **User portal login**<br>![User portal login](17_user_login.png) | **User dashboard and vehicle summary**<br>![User dashboard and vehicle summary](18_user_dashboard_vehicle_summary.png) |
+| **User live vehicle tracking**<br>![User live vehicle tracking](19_user_live_vehicle_tracking.png) | **User battery monitoring**<br>![User battery monitoring](20_user_battery_monitoring_overview.png) | **User battery details and range**<br>![User battery details and range](21_user_battery_details_and_range.png) |
+| **User route and charging information**<br>![User route and charging information](22_user_route_and_charging_information.png) | **ESP32 Serial Monitor readings**<br>![ESP32 Serial Monitor readings](23_esp32_serial_monitor_readings.png) | **ESP32 firmware code and output**<br>![ESP32 firmware code and output](24_esp32_firmware_code_and_output.png) |
+| **Firebase Firestore sensor data**<br>![Firebase Firestore sensor data](25_firebase_firestore_sensor_data.png) | **EV fleet hardware prototype**<br>![EV fleet hardware prototype](26_ev_fleet_hardware_prototype.png) | **Complete project setup**<br>![Complete project setup](27_complete_project_setup.png) |
 
-### 15.1 Owner Portal
-
-**Owner portal login**
-
-![Owner portal login](01_owner_login.png)
-
-**Owner dashboard overview**
-
-![Owner dashboard overview](02_owner_dashboard_overview.png)
-
-**Fleet status**
-
-![Fleet status](03_owner_dashboard_fleet_status.png)
-
-**Dashboard route and alerts**
-
-![Dashboard route and alerts](04_owner_dashboard_route_and_alerts.png)
-
-**Vehicle management**
-
-![Vehicle management](05_vehicle_management.png)
-
-**Live vehicle tracking and charging-station view**
-
-![Live vehicle tracking and charging-station view](06_owner_live_vehicle_tracking.png)
-
-**Battery monitoring**
-
-![Battery monitoring details](07_owner_live_tracking_charging_station_details.png)
-
-**Battery details and range estimation**
-
-![Battery monitoring overview](08_owner_battery_monitoring_overview.png)
-
-**Battery monitoring overview**
-
-![Battery monitoring overview](09_owner_battery_details_and_range_estimation.png)
-
-**Load monitoring**
-
-![Load monitoring](10_owner_battery_analytics_performance_graphs.png)
-
-**Route optimization**
-
-![Route optimization](11_owner_load_monitoring.png)
-
-**Fleet alerts**
-
-![Fleet alerts](12_owner_route_optimization.png)
-
-**Fleet analytics**
-
-![Fleet analytics](13_owner_fleet_alerts_overview.png)
-
-**Owner settings**
-
-![Owner settings](14_owner_fleet_alert_details.png)
-
-**EV user login (user portal)**
-
-![Owner portal additional analytics view](15_owner_fleet_analytics.png)
-
-**Additional owner portal screen**
-
-![Owner settings screen](16_owner_settings.png)
-
-### 15.2 EV User Portal
-
-**EV user login**
-
-![EV user login](17_user_login.png)
-
-**User dashboard and vehicle summary**
-
-![User dashboard and vehicle summary](18_user_dashboard_vehicle_summary.png)
-
-**User live vehicle tracking**
-
-![User live vehicle tracking](19_user_live_vehicle_tracking.png)
-
-**User battery monitoring**
-
-![User battery monitoring](20_user_battery_monitoring_overview.png)
-
-**User battery details and range**
-
-![User battery details and range](21_user_battery_details_and_range.png)
-
-**User route and charging information**
-
-![User route and charging information](22_user_route_and_charging_information.png)
-
-### 15.3 ESP32 Firmware and Serial Output
-
-**ESP32 firmware serial monitor readings**
-
-![ESP32 firmware serial monitor readings](23_esp32_serial_monitor_readings.png)
-
-**Firmware code and execution output**
-
-![Firmware code and execution output](24_esp32_firmware_code_and_output.png)
-
-### 15.4 Firebase Cloud Firestore
-
-**EV-01 sensor data stored in Firebase Cloud Firestore**
-
-![EV-01 sensor data stored in Firebase Cloud Firestore](25_firebase_firestore_sensor_data.png)
-
-### 15.5 Physical Prototype and Complete Project Setup
-
-**EV fleet hardware prototype**
-
-![EV fleet hardware prototype](26_ev_fleet_hardware_prototype.png)
-
-**Complete project setup**
-
-![Complete project setup](27_complete_project_setup.png)
 
 ## ⚙️ 16. Installation and Execution
 
