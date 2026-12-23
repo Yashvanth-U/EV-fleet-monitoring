@@ -686,10 +686,10 @@ EV-fleet-monitoring/
 
 | Name | Role |
 |---|---|
-| Sai Shreeja M. P. | Team Leader |
+| [Sai Shreeja M. P.](https://github.com/SaiShreejaMP-2005) | Team Leader |
 | Shalini M. | Team Member |
 | Varsha N. V. | Team Member |
-| Yashvanth U. | Team Member |
+| [Yashvanth U.](https://github.com/Yashvanth-U) | Team Member / Repository Owner |
 
 ## 🎓 21. Project Domain
 
