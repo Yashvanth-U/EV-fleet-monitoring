@@ -392,123 +392,123 @@ The following screenshots demonstrate the owner portal, user portal, ESP32 firmw
 
 **Owner portal login**
 
-![Owner portal login](01_owner_login.png)
+![Owner portal login](assets/screenshots/owner/01_owner_login.png)
 
 **Owner dashboard overview**
 
-![Owner dashboard overview](02_owner_dashboard_overview.png)
+![Owner dashboard overview](assets/screenshots/owner/02_owner_dashboard_overview.png)
 
 **Fleet status**
 
-![Fleet status](03_owner_dashboard_fleet_status.png)
+![Fleet status](assets/screenshots/owner/03_owner_dashboard_fleet_status.png)
 
 **Dashboard route and alerts**
 
-![Dashboard route and alerts](04_owner_dashboard_route_and_alerts.png)
+![Dashboard route and alerts](assets/screenshots/owner/04_owner_dashboard_route_and_alerts.png)
 
 **Vehicle management**
 
-![Vehicle management](05_vehicle_management.png)
+![Vehicle management](assets/screenshots/owner/05_vehicle_management.png)
 
 **Live vehicle tracking**
 
-![Live vehicle tracking](06_owner_live_vehicle_tracking.png)
+![Live vehicle tracking](assets/screenshots/owner/06_owner_live_vehicle_tracking.png)
 
 **Charging station details**
 
-![Charging station details](07_owner_live_tracking_charging_station_details.png)
+![Charging station details](assets/screenshots/owner/07_owner_live_tracking_charging_station_details.png)
 
 **Battery monitoring overview**
 
-![Battery monitoring overview](08_owner_battery_monitoring_overview.png)
+![Battery monitoring overview](assets/screenshots/owner/08_owner_battery_monitoring_overview.png)
 
 **Battery details and range estimation**
 
-![Battery details and range estimation](09_owner_battery_details_and_range_estimation.png)
+![Battery details and range estimation](assets/screenshots/owner/09_owner_battery_details_and_range_estimation.png)
 
 **Battery analytics and performance graphs**
 
-![Battery analytics and performance graphs](10_owner_battery_analytics_performance_graphs.png)
+![Battery analytics and performance graphs](assets/screenshots/owner/10_owner_battery_analytics_performance_graphs.png)
 
 **Load monitoring**
 
-![Load monitoring](11_owner_load_monitoring.png)
+![Load monitoring](assets/screenshots/owner/11_owner_load_monitoring.png)
 
 **Route optimization**
 
-![Route optimization](12_owner_route_optimization.png)
+![Route optimization](assets/screenshots/owner/12_owner_route_optimization.png)
 
 **Fleet alerts overview**
 
-![Fleet alerts overview](13_owner_fleet_alerts_overview.png)
+![Fleet alerts overview](assets/screenshots/owner/13_owner_fleet_alerts_overview.png)
 
 **Fleet alert details**
 
-![Fleet alert details](14_owner_fleet_alert_details.png)
+![Fleet alert details](assets/screenshots/owner/14_owner_fleet_alert_details.png)
 
 **Fleet analytics**
 
-![Fleet analytics](15_owner_fleet_analytics.png)
+![Fleet analytics](assets/screenshots/owner/15_owner_fleet_analytics.png)
 
 **Owner settings**
 
-![Owner settings](16_owner_settings.png)
+![Owner settings](assets/screenshots/owner/16_owner_settings.png)
 
 
 ### 15.2 User Portal
 
 **User portal login**
 
-![User portal login](17_user_login.png)
+![User portal login](assets/screenshots/user/17_user_login.png)
 
 **User dashboard and vehicle summary**
 
-![User dashboard and vehicle summary](18_user_dashboard_vehicle_summary.png)
+![User dashboard and vehicle summary](assets/screenshots/user/18_user_dashboard_vehicle_summary.png)
 
 **User live vehicle tracking**
 
-![User live vehicle tracking](19_user_live_vehicle_tracking.png)
+![User live vehicle tracking](assets/screenshots/user/19_user_live_vehicle_tracking.png)
 
 **User battery monitoring overview**
 
-![User battery monitoring overview](20_user_battery_monitoring_overview.png)
+![User battery monitoring overview](assets/screenshots/user/20_user_battery_monitoring_overview.png)
 
 **User battery details and range estimation**
 
-![User battery details and range estimation](21_user_battery_details_and_range.png)
+![User battery details and range estimation](assets/screenshots/user/21_user_battery_details_and_range.png)
 
 **Route and charging information**
 
-![Route and charging information](22_user_route_and_charging_information.png)
+![Route and charging information](assets/screenshots/user/22_user_route_and_charging_information.png)
 
 
 ### 15.3 ESP32 Firmware and Serial Monitor
 
 **ESP32 Serial Monitor readings**
 
-![ESP32 Serial Monitor readings](23_esp32_serial_monitor_readings.png)
+![ESP32 Serial Monitor readings](assets/screenshots/arduino/23_esp32_serial_monitor_readings.png)
 
 **ESP32 firmware code and output**
 
-![ESP32 firmware code and output](24_esp32_firmware_code_and_output.png)
+![ESP32 firmware code and output](assets/screenshots/arduino/24_esp32_firmware_code_and_output.png)
 
 
 ### 15.4 Firebase Cloud Firestore
 
 **Firebase Firestore sensor data**
 
-![Firebase Firestore sensor data](25_firebase_firestore_sensor_data.png)
+![Firebase Firestore sensor data](assets/screenshots/firebase/25_firebase_firestore_sensor_data.png)
 
 
 ### 15.5 Hardware Prototype
 
 **EV fleet hardware prototype**
 
-![EV fleet hardware prototype](26_ev_fleet_hardware_prototype.png)
+![EV fleet hardware prototype](assets/hardware/26_ev_fleet_hardware_prototype.png)
 
 **Complete project setup**
 
-![Complete project setup](27_complete_project_setup.png)
+![Complete project setup](assets/hardware/27_complete_project_setup.png)
 
 
 ## ⚙️ 16. Installation and Execution
@@ -587,17 +587,22 @@ The repository contains the Flutter application source, supporting documentation
 
 ```text
 EV-fleet-monitoring/
+├── assets/
+│   ├── screenshots/
+│   │   ├── owner/      # Owner portal screenshots
+│   │   ├── user/       # User portal screenshots
+│   │   ├── arduino/    # ESP32 firmware and Serial Monitor
+│   │   └── firebase/   # Firebase Firestore screenshot
+│   └── hardware/       # Physical prototype photographs
 ├── android/
 ├── docs/
 ├── ios/
-├── lib/                 # Flutter application source
+├── lib/                # Flutter application source
 ├── linux/
 ├── macos/
 ├── test/
 ├── web/
 ├── windows/
-├── 01_owner_login.png
-├── ...                  # Remaining numbered project images (01–27)
 ├── pubspec.yaml
 ├── firebase.json
 └── README.md
