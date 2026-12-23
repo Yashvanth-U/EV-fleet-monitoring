@@ -385,41 +385,41 @@ The troubleshooting process provided practical experience in:
 
 ## 📸 15. Project Demonstration and Screenshots
 
-The gallery below presents the application, embedded firmware, cloud database and physical prototype. Images are arranged in two columns to reduce unnecessary vertical space.
+The gallery is arranged in compact two-column rows. Captions have been matched to the visible content of each uploaded image.
 
 ### 15.1 Owner Portal
 
 <table>
 <tr>
-<td align="center"><strong>Owner login</strong><br><img src="screenshots/owner/01_login_owner.png" width="420" alt="Owner login"></td>
-<td align="center"><strong>Fleet dashboard</strong><br><img src="screenshots/owner/02_owner_dashboard.png" width="420" alt="Owner fleet dashboard"></td>
+<td width="50%" align="center"><b>Owner Login</b><br><img src="screenshots/owner/01_login_owner.png" width="360" alt="Owner login screen"></td>
+<td width="50%" align="center"><b>Owner Dashboard</b><br><img src="screenshots/owner/02_owner_dashboard.png" width="360" alt="Owner fleet dashboard"></td>
 </tr>
 <tr>
-<td align="center"><strong>Fleet status</strong><br><img src="screenshots/owner/03_owner_dashboard_fleet_status.png" width="420" alt="Fleet status"></td>
-<td align="center"><strong>Dashboard alerts and route overview</strong><br><img src="screenshots/owner/04_owner_dashboard_alerts.png" width="420" alt="Dashboard alerts"></td>
+<td align="center"><b>Fleet Status and Vehicle Summary</b><br><img src="screenshots/owner/03_owner_dashboard_fleet_status.png" width="360" alt="Fleet status and vehicle summary"></td>
+<td align="center"><b>Dashboard Alerts and Route Overview</b><br><img src="screenshots/owner/04_owner_dashboard_alerts.png" width="360" alt="Dashboard alerts and route overview"></td>
 </tr>
 <tr>
-<td align="center"><strong>Vehicle management</strong><br><img src="screenshots/owner/05_vehicle_management.png" width="420" alt="Vehicle management"></td>
-<td align="center"><strong>Live vehicle tracking</strong><br><img src="screenshots/owner/06_owner_live_tracking.png" width="420" alt="Owner live tracking"></td>
+<td align="center"><b>Vehicle Management</b><br><img src="screenshots/owner/05_vehicle_management.png" width="360" alt="Vehicle management"></td>
+<td align="center"><b>Live Tracking and Map View</b><br><img src="screenshots/owner/06_owner_live_tracking.png" width="360" alt="Live tracking map view"></td>
 </tr>
 <tr>
-<td align="center"><strong>Charging-station details</strong><br><img src="screenshots/owner/07_owner_live_tracking_charger_details.png" width="420" alt="Charging station details"></td>
-<td align="center"><strong>Battery monitoring</strong><br><img src="screenshots/owner/08_owner_battery_monitoring.png" width="420" alt="Owner battery monitoring"></td>
+<td align="center"><b>Battery Monitoring – Overview</b><br><img src="screenshots/owner/07_owner_live_tracking_charger_details.png" width="360" alt="Battery monitoring overview"></td>
+<td align="center"><b>Battery Monitoring – Vehicle Details</b><br><img src="screenshots/owner/08_owner_battery_monitoring.png" width="360" alt="Battery monitoring vehicle details"></td>
 </tr>
 <tr>
-<td align="center"><strong>Battery details and range estimation</strong><br><img src="screenshots/owner/09_owner_battery_monitoring_details.png" width="420" alt="Owner battery details"></td>
-<td align="center"><strong>Battery analytics</strong><br><img src="screenshots/owner/10_battery_analytics.png" width="420" alt="Battery analytics"></td>
+<td align="center"><b>Battery Performance Charts</b><br><img src="screenshots/owner/09_owner_battery_monitoring_details.png" width="360" alt="Battery performance charts"></td>
+<td align="center"><b>Load Monitoring</b><br><img src="screenshots/owner/10_battery_analytics.png" width="360" alt="Load monitoring dashboard"></td>
 </tr>
 <tr>
-<td align="center"><strong>Load monitoring</strong><br><img src="screenshots/owner/11_load_monitoring.png" width="420" alt="Load monitoring"></td>
-<td align="center"><strong>Route optimization</strong><br><img src="screenshots/owner/12_route_optimization.png" width="420" alt="Route optimization"></td>
+<td align="center"><b>Route Optimization and Map</b><br><img src="screenshots/owner/11_load_monitoring.png" width="360" alt="Route optimization map"></td>
+<td align="center"><b>Fleet Alerts</b><br><img src="screenshots/owner/12_route_optimization.png" width="360" alt="Fleet alerts screen"></td>
 </tr>
 <tr>
-<td align="center"><strong>Fleet alerts</strong><br><img src="screenshots/owner/13_alerts.png" width="420" alt="Fleet alerts"></td>
-<td align="center"><strong>Fleet analytics</strong><br><img src="screenshots/owner/14_analytics.png" width="420" alt="Fleet analytics"></td>
+<td align="center"><b>Alerts and Status Analytics</b><br><img src="screenshots/owner/13_alerts.png" width="360" alt="Alerts and status analytics"></td>
+<td align="center"><b>Owner Settings</b><br><img src="screenshots/owner/14_analytics.png" width="360" alt="Owner settings screen"></td>
 </tr>
 <tr>
-<td align="center"><strong>Owner settings</strong><br><img src="screenshots/owner/15_owner_settings.png" width="420" alt="Owner settings"></td>
+<td align="center"><b>Login Screen – Additional View</b><br><img src="screenshots/owner/15_owner_settings.png" width="360" alt="Additional login screen view"></td>
 <td></td>
 </tr>
 </table>
@@ -428,16 +428,16 @@ The gallery below presents the application, embedded firmware, cloud database an
 
 <table>
 <tr>
-<td align="center"><strong>EV user login</strong><br><img src="screenshots/user/16_user_login.png" width="420" alt="EV user login"></td>
-<td align="center"><strong>Individual vehicle dashboard</strong><br><img src="screenshots/user/17_user_dashboard.png" width="420" alt="EV user dashboard"></td>
+<td width="50%" align="center"><b>EV User Login</b><br><img src="screenshots/user/16_user_login.png" width="360" alt="EV user login"></td>
+<td width="50%" align="center"><b>User Dashboard and Vehicle Summary</b><br><img src="screenshots/user/17_user_dashboard.png" width="360" alt="EV user dashboard"></td>
 </tr>
 <tr>
-<td align="center"><strong>Live location tracking</strong><br><img src="screenshots/user/18_user_live_tracking.png" width="420" alt="User live tracking"></td>
-<td align="center"><strong>Battery monitoring</strong><br><img src="screenshots/user/19_user_battery_monitoring.png" width="420" alt="User battery monitoring"></td>
+<td align="center"><b>User Live Tracking</b><br><img src="screenshots/user/18_user_live_tracking.png" width="360" alt="User live tracking"></td>
+<td align="center"><b>User Battery Monitoring</b><br><img src="screenshots/user/19_user_battery_monitoring.png" width="360" alt="User battery monitoring"></td>
 </tr>
 <tr>
-<td align="center"><strong>Battery details and estimated range</strong><br><img src="screenshots/user/20_user_battery_details.png" width="420" alt="User battery details"></td>
-<td align="center"><strong>Route planning and charging</strong><br><img src="screenshots/user/21_user_route_charging.png" width="420" alt="User route and charging"></td>
+<td align="center"><b>Battery Details and Range</b><br><img src="screenshots/user/20_user_battery_details.png" width="360" alt="User battery details and range"></td>
+<td align="center"><b>Route and Charging Information</b><br><img src="screenshots/user/21_user_route_charging.png" width="360" alt="User route and charging information"></td>
 </tr>
 </table>
 
@@ -445,22 +445,21 @@ The gallery below presents the application, embedded firmware, cloud database an
 
 <table>
 <tr>
-<td align="center"><strong>Arduino Serial Monitor</strong><br><img src="screenshots/arduino/22_arduino_serial_monitor.png" width="420" alt="Arduino Serial Monitor"></td>
-<td align="center"><strong>Arduino firmware and output</strong><br><img src="screenshots/arduino/23_arduino_code_and_output.png" width="420" alt="Arduino firmware and output"></td>
+<td width="50%" align="center"><b>Arduino Serial Monitor Readings</b><br><img src="screenshots/arduino/22_arduino_serial_monitor.png" width="360" alt="Arduino Serial Monitor readings"></td>
+<td width="50%" align="center"><b>Arduino Code and Output</b><br><img src="screenshots/arduino/23_arduino_code_and_output.png" width="360" alt="Arduino code and output"></td>
 </tr>
 </table>
 
 ### 15.4 Firebase Cloud Firestore
 
-<p align="center"><strong>EV-01 vehicle data in Firebase Firestore</strong></p>
-<p align="center"><img src="screenshots/firebase/24_firebase_firestore.png" width="700" alt="Firebase Firestore EV-01"></p>
+<p align="center"><b>EV-01 Data Stored in Firebase Firestore</b><br><img src="screenshots/firebase/24_firebase_firestore.png" width="560" alt="Firebase Firestore EV-01 data"></p>
 
 ### 15.5 Physical Prototype
 
 <table>
 <tr>
-<td align="center"><strong>Hardware prototype</strong><br><img src="hardware/25_hardware_prototype.png" width="420" alt="EV Fleet hardware prototype"></td>
-<td align="center"><strong>Complete project setup</strong><br><img src="hardware/26_complete_project_setup.png" width="420" alt="Complete EV Fleet setup"></td>
+<td width="50%" align="center"><b>EV Fleet Hardware Prototype</b><br><img src="hardware/25_hardware_prototype.png" width="360" alt="EV Fleet hardware prototype"></td>
+<td width="50%" align="center"><b>Complete Project Setup</b><br><img src="hardware/26_complete_project_setup.png" width="360" alt="Complete project setup"></td>
 </tr>
 </table>
 
