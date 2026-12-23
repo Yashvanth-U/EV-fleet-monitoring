@@ -385,8 +385,10 @@ The troubleshooting process provided practical experience in:
 
 ## 📸 15. Project Demonstration and Screenshots
 
-The following screenshots demonstrate the owner portal, user portal, ESP32 firmware, Firebase Cloud Firestore and the physical prototype.
+The following project images are grouped into collapsible sections to keep the README compact. Expand a category to view its screenshots.
 
+<details>
+<summary><strong>Owner Portal</strong></summary>
 
 ### 15.1 Owner Portal
 
@@ -454,6 +456,10 @@ The following screenshots demonstrate the owner portal, user portal, ESP32 firmw
 
 ![Owner settings](assets/screenshots/owner/16_owner_settings.png)
 
+</details>
+
+<details>
+<summary><strong>User Portal</strong></summary>
 
 ### 15.2 User Portal
 
@@ -481,6 +487,10 @@ The following screenshots demonstrate the owner portal, user portal, ESP32 firmw
 
 ![Route and charging information](assets/screenshots/user/22_user_route_and_charging_information.png)
 
+</details>
+
+<details>
+<summary><strong>ESP32 Firmware and Serial Monitor</strong></summary>
 
 ### 15.3 ESP32 Firmware and Serial Monitor
 
@@ -492,6 +502,10 @@ The following screenshots demonstrate the owner portal, user portal, ESP32 firmw
 
 ![ESP32 firmware code and output](assets/screenshots/arduino/24_esp32_firmware_code_and_output.png)
 
+</details>
+
+<details>
+<summary><strong>Firebase Cloud Firestore</strong></summary>
 
 ### 15.4 Firebase Cloud Firestore
 
@@ -499,6 +513,10 @@ The following screenshots demonstrate the owner portal, user portal, ESP32 firmw
 
 ![Firebase Firestore sensor data](assets/screenshots/firebase/25_firebase_firestore_sensor_data.png)
 
+</details>
+
+<details>
+<summary><strong>Hardware Prototype</strong></summary>
 
 ### 15.5 Hardware Prototype
 
@@ -509,6 +527,8 @@ The following screenshots demonstrate the owner portal, user portal, ESP32 firmw
 **Complete project setup**
 
 ![Complete project setup](assets/hardware/27_complete_project_setup.png)
+
+</details>
 
 
 ## ⚙️ 16. Installation and Execution
