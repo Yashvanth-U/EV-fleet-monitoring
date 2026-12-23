@@ -409,7 +409,7 @@ The Arduino IDE is used for ESP32 programming, while the Serial Monitor displays
 
 Firebase Cloud Firestore stores the vehicle parameters transmitted by the ESP32.
 
-![Firebase Firestore Data](assets/screenshots/firebase_firestore.png)
+![Firebase Cloud Firestore – EV-01 vehicle data](assets/screenshots/firebase_firestore_ev01.jpg)
 
 ### 15.5 Flutter Application
 
