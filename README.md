@@ -400,15 +400,15 @@ The gallery follows the order of the screenshots in the project demonstration PD
 </tr>
 <tr>
 <td align="center"><b>Vehicle Management</b><br><img src="screenshots/owner/05_vehicle_management.png" width="100%" alt="Vehicle management"></td>
-<td align="center"><b>Live Vehicle Tracking</b><br><img src="screenshots/owner/06_owner_live_tracking.png" width="100%" alt="Owner live vehicle tracking"></td>
+<td align="center"><b>Live Vehicle Tracking and Charging Station Details</b><br><img src="screenshots/owner/06_owner_live_tracking.png" width="100%" alt="Owner live vehicle tracking"></td>
 </tr>
 <tr>
-<td align="center"><b>Live Tracking and Charging Station Details</b><br><img src="screenshots/owner/07_owner_live_tracking_charger_details.png" width="100%" alt="Live tracking and charging station details"></td>
-<td align="center"><b>Battery Monitoring Overview</b><br><img src="screenshots/owner/08_owner_battery_monitoring.png" width="100%" alt="Owner battery monitoring overview"></td>
+<td align="center"><b>Battery Monitoring Overview</b><br><img src="screenshots/owner/07_owner_live_tracking_charger_details.png" width="100%" alt="Live tracking and charging station details"></td>
+<td align="center"><b>Battery Details and Range Estimation</b><br><img src="screenshots/owner/08_owner_battery_monitoring.png" width="100%" alt="Owner battery monitoring overview"></td>
 </tr>
 <tr>
-<td align="center"><b>Battery Details and Range Estimation</b><br><img src="screenshots/owner/09_owner_battery_monitoring_details.png" width="100%" alt="Battery details and range estimation"></td>
-<td align="center"><b>Battery Analytics and Performance Graphs</b><br><img src="screenshots/owner/10_battery_analytics.png" width="100%" alt="Battery analytics and performance graphs"></td>
+<td align="center"><b>Battery Analytics and Performance Graphs</b><br><img src="screenshots/owner/09_owner_battery_monitoring_details.png" width="100%" alt="Battery details and range estimation"></td>
+<td align="center"><b>Additional Battery Analytics</b><br><img src="screenshots/owner/10_battery_analytics.png" width="100%" alt="Battery analytics and performance graphs"></td>
 </tr>
 <tr>
 <td align="center"><b>Load Monitoring</b><br><img src="screenshots/owner/11_load_monitoring.png" width="100%" alt="Vehicle load monitoring"></td>
