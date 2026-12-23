@@ -385,41 +385,41 @@ The troubleshooting process provided practical experience in:
 
 ## 📸 15. Project Demonstration and Screenshots
 
-The gallery is arranged in compact two-column rows. Captions have been matched to the visible content of each uploaded image.
+The screenshots are grouped by application role and system component. Captions below match the uploaded file names and their intended content.
 
-### 15.1 Owner Portal
+### 15.1 Fleet Owner Portal
 
 <table>
 <tr>
-<td width="50%" align="center"><b>Owner Login</b><br><img src="screenshots/owner/01_login_owner.png" width="360" alt="Owner login screen"></td>
-<td width="50%" align="center"><b>Owner Dashboard</b><br><img src="screenshots/owner/02_owner_dashboard.png" width="360" alt="Owner fleet dashboard"></td>
+<td width="50%" align="center"><b>Owner Login</b><br><img src="screenshots/owner/01_login_owner.png" width="300" alt="Fleet owner login"></td>
+<td width="50%" align="center"><b>Owner Dashboard</b><br><img src="screenshots/owner/02_owner_dashboard.png" width="300" alt="Fleet owner dashboard"></td>
 </tr>
 <tr>
-<td align="center"><b>Fleet Status and Vehicle Summary</b><br><img src="screenshots/owner/03_owner_dashboard_fleet_status.png" width="360" alt="Fleet status and vehicle summary"></td>
-<td align="center"><b>Dashboard Alerts and Route Overview</b><br><img src="screenshots/owner/04_owner_dashboard_alerts.png" width="360" alt="Dashboard alerts and route overview"></td>
+<td align="center"><b>Fleet Status Overview</b><br><img src="screenshots/owner/03_owner_dashboard_fleet_status.png" width="300" alt="Fleet status overview"></td>
+<td align="center"><b>Dashboard Alerts</b><br><img src="screenshots/owner/04_owner_dashboard_alerts.png" width="300" alt="Dashboard alerts"></td>
 </tr>
 <tr>
-<td align="center"><b>Vehicle Management</b><br><img src="screenshots/owner/05_vehicle_management.png" width="360" alt="Vehicle management"></td>
-<td align="center"><b>Live Tracking and Map View</b><br><img src="screenshots/owner/06_owner_live_tracking.png" width="360" alt="Live tracking map view"></td>
+<td align="center"><b>Vehicle Management</b><br><img src="screenshots/owner/05_vehicle_management.png" width="300" alt="Vehicle management"></td>
+<td align="center"><b>Live Vehicle Tracking</b><br><img src="screenshots/owner/06_owner_live_tracking.png" width="300" alt="Live vehicle tracking"></td>
 </tr>
 <tr>
-<td align="center"><b>Battery Monitoring – Overview</b><br><img src="screenshots/owner/07_owner_live_tracking_charger_details.png" width="360" alt="Battery monitoring overview"></td>
-<td align="center"><b>Battery Monitoring – Vehicle Details</b><br><img src="screenshots/owner/08_owner_battery_monitoring.png" width="360" alt="Battery monitoring vehicle details"></td>
+<td align="center"><b>Charging Station Details</b><br><img src="screenshots/owner/07_owner_live_tracking_charger_details.png" width="300" alt="Live tracking with charger details"></td>
+<td align="center"><b>Battery Monitoring</b><br><img src="screenshots/owner/08_owner_battery_monitoring.png" width="300" alt="Battery monitoring dashboard"></td>
 </tr>
 <tr>
-<td align="center"><b>Battery Performance Charts</b><br><img src="screenshots/owner/09_owner_battery_monitoring_details.png" width="360" alt="Battery performance charts"></td>
-<td align="center"><b>Load Monitoring</b><br><img src="screenshots/owner/10_battery_analytics.png" width="360" alt="Load monitoring dashboard"></td>
+<td align="center"><b>Battery Monitoring Details</b><br><img src="screenshots/owner/09_owner_battery_monitoring_details.png" width="300" alt="Detailed battery monitoring"></td>
+<td align="center"><b>Battery Analytics</b><br><img src="screenshots/owner/10_battery_analytics.png" width="300" alt="Battery analytics"></td>
 </tr>
 <tr>
-<td align="center"><b>Route Optimization and Map</b><br><img src="screenshots/owner/11_load_monitoring.png" width="360" alt="Route optimization map"></td>
-<td align="center"><b>Fleet Alerts</b><br><img src="screenshots/owner/12_route_optimization.png" width="360" alt="Fleet alerts screen"></td>
+<td align="center"><b>Load Monitoring</b><br><img src="screenshots/owner/11_load_monitoring.png" width="300" alt="Vehicle load monitoring"></td>
+<td align="center"><b>Route Optimization</b><br><img src="screenshots/owner/12_route_optimization.png" width="300" alt="Route optimization"></td>
 </tr>
 <tr>
-<td align="center"><b>Alerts and Status Analytics</b><br><img src="screenshots/owner/13_alerts.png" width="360" alt="Alerts and status analytics"></td>
-<td align="center"><b>Owner Settings</b><br><img src="screenshots/owner/14_analytics.png" width="360" alt="Owner settings screen"></td>
+<td align="center"><b>Fleet Alerts</b><br><img src="screenshots/owner/13_alerts.png" width="300" alt="Fleet alerts"></td>
+<td align="center"><b>Fleet Analytics</b><br><img src="screenshots/owner/14_analytics.png" width="300" alt="Fleet analytics"></td>
 </tr>
 <tr>
-<td align="center"><b>Login Screen – Additional View</b><br><img src="screenshots/owner/15_owner_settings.png" width="360" alt="Additional login screen view"></td>
+<td align="center"><b>Owner Settings</b><br><img src="screenshots/owner/15_owner_settings.png" width="300" alt="Owner settings"></td>
 <td></td>
 </tr>
 </table>
@@ -428,37 +428,40 @@ The gallery is arranged in compact two-column rows. Captions have been matched t
 
 <table>
 <tr>
-<td width="50%" align="center"><b>User Dashboard – Vehicle Overview</b><br><img src="screenshots/user/16_user_login.png" width="340" alt="User dashboard vehicle overview"></td>
-<td width="50%" align="center"><b>Live Vehicle Location Map</b><br><img src="screenshots/user/17_user_dashboard.png" width="340" alt="Live vehicle location map"></td>
+<td width="50%" align="center"><b>EV User Login</b><br><img src="screenshots/user/16_user_login.png" width="300" alt="EV user login"></td>
+<td width="50%" align="center"><b>User Dashboard and Vehicle Summary</b><br><img src="screenshots/user/17_user_dashboard.png" width="300" alt="User dashboard and vehicle summary"></td>
 </tr>
 <tr>
-<td align="center"><b>Vehicle Status and Monitoring Dashboard</b><br><img src="screenshots/user/18_user_live_tracking.png" width="340" alt="Vehicle status and monitoring dashboard"></td>
-<td align="center"><b>Battery Monitoring</b><br><img src="screenshots/user/19_user_battery_monitoring.png" width="340" alt="Battery monitoring"></td>
+<td align="center"><b>Live Vehicle Tracking</b><br><img src="screenshots/user/18_user_live_tracking.png" width="300" alt="User live vehicle tracking"></td>
+<td align="center"><b>Battery Monitoring</b><br><img src="screenshots/user/19_user_battery_monitoring.png" width="300" alt="User battery monitoring"></td>
 </tr>
 <tr>
-<td align="center"><b>Route Planning and Map View</b><br><img src="screenshots/user/20_user_battery_details.png" width="340" alt="Route planning map view"></td>
-<td></td>
+<td align="center"><b>Battery Details and Range</b><br><img src="screenshots/user/20_user_battery_details.png" width="300" alt="User battery details and range"></td>
+<td align="center"><b>Route and Charging Information</b><br><img src="screenshots/user/21_user_route_charging.png" width="300" alt="User route and charging information"></td>
 </tr>
 </table>
 
 ### 15.3 ESP32 Firmware and Serial Output
 
-**ESP32 Serial Monitor – Sensor Readings and Firmware Output**
-
-<img src="screenshots/arduino/22_arduino_serial_monitor.png" width="360" alt="ESP32 serial monitor readings">
+<table>
+<tr>
+<td width="50%" align="center"><b>ESP32 Serial Monitor Readings</b><br><img src="screenshots/arduino/22_arduino_serial_monitor.png" width="300" alt="ESP32 serial monitor readings"></td>
+<td width="50%" align="center"><b>Firmware Code and Execution Output</b><br><img src="screenshots/arduino/23_arduino_code_and_output.png" width="300" alt="ESP32 firmware code and execution output"></td>
+</tr>
+</table>
 
 ### 15.4 Firebase Cloud Firestore
 
-**Firebase Cloud Firestore – EV-01 Data Sheet**
+**EV-01 Sensor Data Stored in Firebase Cloud Firestore**
 
-<img src="screenshots/arduino/23_arduino_code_and_output.png" width="360" alt="Firebase Cloud Firestore EV-01 data sheet">
+<img src="screenshots/firebase/24_firebase_firestore.png" width="300" alt="EV-01 sensor data in Firebase Cloud Firestore">
 
 ### 15.5 Physical Prototype
 
 <table>
 <tr>
-<td width="50%" align="center"><b>EV Fleet Hardware Prototype</b><br><img src="hardware/25_hardware_prototype.png" width="340" alt="EV Fleet hardware prototype"></td>
-<td width="50%" align="center"><b>Complete Project Setup</b><br><img src="hardware/26_complete_project_setup.png" width="340" alt="Complete EV Fleet project setup"></td>
+<td width="50%" align="center"><b>EV Fleet Hardware Prototype</b><br><img src="hardware/25_hardware_prototype.png" width="300" alt="EV Fleet hardware prototype"></td>
+<td width="50%" align="center"><b>Complete Project Setup</b><br><img src="hardware/26_complete_project_setup.png" width="300" alt="Complete EV Fleet project setup"></td>
 </tr>
 </table>
 
@@ -532,36 +535,34 @@ Configure Firebase and mapping credentials before running the application.
 - Add sensitive configuration files to `.gitignore`.
 - Rotate credentials if they have previously been exposed.
 
-## 📁 18. Recommended Repository Structure
+## 📁 18. Repository Structure
+
+The repository currently uses the following main folders:
 
 ```text
-EV-Fleet-Monitoring-System/
-│
-├── README.md
-│
-├── hardware/
-│   ├── esp32_firmware/
-│   ├── circuit_diagrams/
-│   └── hardware_images/
-│
-├── flutter_app/
-│   ├── lib/
-│   ├── android/
-│   ├── web/
-│   └── pubspec.yaml
-│
+EV-fleet-monitoring/
+├── android/
 ├── assets/
-│   ├── hardware/
-│   └── screenshots/
-│
 ├── docs/
-│   ├── system_architecture.png
-│   └── project_documentation.pdf
-│
-└── .gitignore
+├── hardware/
+│   ├── 25_hardware_prototype.png
+│   └── 26_complete_project_setup.png
+├── ios/
+├── lib/                 # Flutter application source
+├── linux/
+├── macos/
+├── screenshots/
+│   ├── arduino/
+│   ├── firebase/
+│   ├── owner/
+│   └── user/
+├── test/
+├── web/
+├── windows/
+├── pubspec.yaml
+├── firebase.json
+└── README.md
 ```
-
-*This is a recommended structure. Adjust folder names to match the actual repository.*
 
 ## 🚀 19. Future Enhancements
 
