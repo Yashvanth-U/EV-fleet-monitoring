@@ -428,16 +428,16 @@ The gallery is arranged in compact two-column rows. Captions have been matched t
 
 <table>
 <tr>
-<td width="50%" align="center"><b>EV User Login</b><br><img src="screenshots/user/16_user_login.png" width="360" alt="EV user login"></td>
-<td width="50%" align="center"><b>User Dashboard and Vehicle Summary</b><br><img src="screenshots/user/17_user_dashboard.png" width="360" alt="EV user dashboard"></td>
+<td width="50%" align="center"><b>User Dashboard – Vehicle Overview</b><br><img src="screenshots/user/16_user_login.png" width="340" alt="User dashboard vehicle overview"></td>
+<td width="50%" align="center"><b>Live Vehicle Location Map</b><br><img src="screenshots/user/17_user_dashboard.png" width="340" alt="Live vehicle location map"></td>
 </tr>
 <tr>
-<td align="center"><b>User Live Tracking</b><br><img src="screenshots/user/18_user_live_tracking.png" width="360" alt="User live tracking"></td>
-<td align="center"><b>User Battery Monitoring</b><br><img src="screenshots/user/19_user_battery_monitoring.png" width="360" alt="User battery monitoring"></td>
+<td align="center"><b>Vehicle Status and Monitoring Dashboard</b><br><img src="screenshots/user/18_user_live_tracking.png" width="340" alt="Vehicle status and monitoring dashboard"></td>
+<td align="center"><b>Battery Monitoring</b><br><img src="screenshots/user/19_user_battery_monitoring.png" width="340" alt="Battery monitoring"></td>
 </tr>
 <tr>
-<td align="center"><b>Battery Details and Range</b><br><img src="screenshots/user/20_user_battery_details.png" width="360" alt="User battery details and range"></td>
-<td align="center"><b>Route and Charging Information</b><br><img src="screenshots/user/21_user_route_charging.png" width="360" alt="User route and charging information"></td>
+<td align="center"><b>Route Planning and Map View</b><br><img src="screenshots/user/20_user_battery_details.png" width="340" alt="Route planning map view"></td>
+<td></td>
 </tr>
 </table>
 
@@ -445,8 +445,12 @@ The gallery is arranged in compact two-column rows. Captions have been matched t
 
 <table>
 <tr>
-<td width="50%" align="center"><b>Arduino Serial Monitor Readings</b><br><img src="screenshots/arduino/22_arduino_serial_monitor.png" width="360" alt="Arduino Serial Monitor readings"></td>
-<td width="50%" align="center"><b>Arduino Code and Output</b><br><img src="screenshots/arduino/23_arduino_code_and_output.png" width="360" alt="Arduino code and output"></td>
+<td width="50%" align="center"><b>Arduino Serial Monitor / Firmware Output</b><br><img src="screenshots/arduino/22_arduino_serial_monitor.png" width="340" alt="Arduino serial monitor and firmware output"></td>
+<td align="center"><b>Code and Configuration Screen</b><br><img src="screenshots/user/21_user_route_charging.png" width="340" alt="Code and configuration screen"></td>
+</tr>
+<tr>
+<td align="center"><b>Additional Code / Database View</b><br><img src="screenshots/arduino/23_arduino_code_and_output.png" width="340" alt="Additional code or database view"></td>
+<td></td>
 </tr>
 </table>
 
