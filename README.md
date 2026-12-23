@@ -385,53 +385,25 @@ The troubleshooting process provided practical experience in:
 
 ## 📸 15. Project Demonstration and Screenshots
 
-The following photographs and screenshots demonstrate the hardware prototype, embedded system operation, Firebase integration and Flutter application.
+This section documents the user interface, embedded firmware, cloud database and physical prototype. Screenshots are grouped in the same sequence as the project workflow so readers can understand the complete system.
 
-### 15.1 Hardware Prototype
+### 15.1 Owner Portal
 
-The physical prototype integrates the ESP32, battery pack, BMS, INA219 sensor, temperature sensors, GPS module and load measurement system.
+The owner portal provides fleet-level visibility, including the dashboard, vehicle list, live tracking, battery monitoring, load monitoring, route planning, alerts, analytics and settings.
 
-![EV Fleet Hardware Prototype](assets/hardware/ev_hardware.jpg)
+### 15.2 EV User Portal
 
-### 15.2 Complete System Demonstration
+The EV user portal provides an individual vehicle view with dashboard, live location, battery information, load information, route and charging features.
 
-The hardware prototype is connected to the laptop for system operation and application demonstration.
+### 15.3 Embedded Hardware and Cloud Integration
 
-![EV Fleet Complete Setup](assets/hardware/complete_setup.jpg)
+The physical prototype combines the ESP32 controller, 3-cell battery pack and BMS, battery measurement circuitry, temperature probes, load measurement interface and motor demonstration. The Arduino IDE Serial Monitor is used to inspect the sensor output. Firebase Cloud Firestore stores the vehicle document used by the application.
 
-### 15.3 ESP32 Firmware and Sensor Readings
+**Firebase Firestore – EV-01**
 
-The Arduino IDE is used for ESP32 programming, while the Serial Monitor displays the collected sensor readings.
+![Firebase Firestore vehicle data](assets/screenshots/firebase_firestore_ev01.jpg)
 
-![ESP32 Sensor Readings](assets/screenshots/esp32_serial_monitor.png)
-
-### 15.4 Firebase Cloud Firestore
-
-Firebase Cloud Firestore stores the vehicle parameters transmitted by the ESP32.
-
-![Firebase Cloud Firestore – EV-01 vehicle data](assets/screenshots/firebase_firestore_ev01.jpg)
-
-### 15.5 Flutter Application
-
-The application provides a centralized fleet management interface.
-
-**Login Interface**
-
-![EV Fleet Login](assets/screenshots/login.png)
-
-**Fleet Dashboard**
-
-![Fleet Dashboard](assets/screenshots/dashboard.png)
-
-**Battery Monitoring**
-
-![Battery Monitoring](assets/screenshots/battery_monitoring.png)
-
-**Live Tracking**
-
-![Live Tracking](assets/screenshots/live_tracking.png)
-
-*Replace the example image paths with the actual filenames and locations in your GitHub repository.*
+> Note: The Firebase screenshot above is currently present in the repository. The remaining owner/user interface screenshots, Arduino screenshots and prototype photographs supplied in the project evidence PDF still need to be added to the repository under `assets/screenshots/` and `assets/hardware/`. The README intentionally does not reference missing image files, preventing broken-image icons on GitHub.
 
 ## ⚙️ 16. Installation and Execution
 
