@@ -48,52 +48,89 @@ The system aims to improve vehicle monitoring, support energy-aware decision-mak
 
 ## 🏗️ 4. System Architecture
 
-The proposed system follows a sensor-to-cloud-to-dashboard architecture.
+The project follows a **sensor-to-edge-to-cloud-to-application** architecture. The ESP32 collects measurements from the connected sensors, sends the available vehicle data over Wi-Fi to Firebase Cloud Firestore, and the Flutter application reads the stored data for fleet monitoring.
 
-### 4.1 System Workflow
+### 4.1 High-Level Architecture
 
-1. Sensors collect battery, temperature, load and location information.
-2. ESP32 processes the sensor readings.
-3. Wi-Fi connectivity transfers the collected information to Firebase.
-4. Firebase Cloud Firestore stores the vehicle information.
-5. The Flutter application retrieves the stored information.
-6. The dashboard displays vehicle parameters and fleet status.
-7. Route-planning and charging information support logistics-related decisions.
+```mermaid
+flowchart TB
+    subgraph VEH["EV Prototype and Sensors"]
+        INA["INA219<br/>Battery voltage and current"]
+        TEMP["4 × DS18B20<br/>Temperature"]
+        GPS["NEO-6M GPS<br/>Location and speed"]
+        LOAD["Load cell + HX711<br/>Payload"]
+        BAT["3S battery pack + BMS"]
+    end
 
-### 4.2 Architecture Diagram
+    ESP["ESP32<br/>Sensor acquisition and processing"]
+    WIFI["Wi-Fi"]
+    FIRE["Firebase Cloud Firestore"]
+    APP["Flutter Fleet Monitoring App"]
 
-```text
-              ELECTRIC VEHICLE
-                     |
-          +----------+----------+
-          |          |          |
-        INA219     DS18B20    NEO-6M
-          |          |          |
-          |          |          |
-          |       Temperature  GPS
-          |       Monitoring   Data
-          |          |          |
-          +----------+----------+
-                     |
-              Load Cell + HX711
-                     |
-                  ESP32
-                     |
-                Wi-Fi Network
-                     |
-             Firebase Firestore
-                     |
-             Flutter Application
-                     |
-       +-------------+-------------+
-       |             |             |
-    Dashboard    Monitoring    Live Tracking
-       |             |             |
-       +-------------+-------------+
-                     |
-          Route and Charging
-              Information
+    BAT --> INA
+    INA --> ESP
+    TEMP --> ESP
+    GPS --> ESP
+    LOAD --> ESP
+    ESP --> WIFI --> FIRE
+    FIRE --> APP
+
+    subgraph UI["Application Features"]
+        DASH["Fleet dashboard"]
+        BM["Battery and temperature monitoring"]
+        TRACK["Live vehicle tracking"]
+        PAYLOAD["Load monitoring"]
+        ROUTE["Route and charging information"]
+        ALERT["Alerts and analytics"]
+    end
+
+    APP --> DASH
+    APP --> BM
+    APP --> TRACK
+    APP --> PAYLOAD
+    APP --> ROUTE
+    APP --> ALERT
 ```
+
+### 4.2 Hardware Layer
+
+- **ESP32:** Main controller for reading sensors and communicating with the cloud.
+- **INA219:** Measures battery-side voltage and current; power can be calculated from the measurements.
+- **DS18B20 sensors:** Collect temperature readings at multiple points.
+- **NEO-6M GPS:** Supplies location and speed data when a valid GPS fix is available.
+- **Load cell and HX711:** Measure the prototype payload after calibration.
+- **3S battery pack and BMS:** Provide the prototype's battery supply and cell protection.
+
+### 4.3 Cloud and Application Layer
+
+1. The ESP32 reads the connected sensors.
+2. Firmware prepares the measurements and sends available fields through Wi-Fi.
+3. Firebase Cloud Firestore stores the vehicle data in the configured collection/document.
+4. The Flutter application retrieves the stored values.
+5. Dashboard modules display the vehicle, battery, temperature, load and location information.
+6. Route and charging information are presented by the application using its configured map/service integrations.
+
+### 4.4 Data Flow
+
+```mermaid
+sequenceDiagram
+    participant S as Sensors
+    participant E as ESP32
+    participant F as Firebase Firestore
+    participant A as Flutter App
+    S->>E: Sensor measurements
+    E->>E: Read and prepare data
+    E->>F: Upload vehicle fields over Wi-Fi
+    F-->>A: Stored vehicle data
+    A->>A: Update dashboard views
+    A-->>A: Show monitoring, tracking and alerts
+```
+
+### 4.5 Range Estimation and Route Features
+
+The application includes range-estimation and route-planning features. Range estimation can use available battery, speed, payload and operating-condition inputs. Route and charging information use the configured map and service integrations.
+
+These are application-level features; the presence of an AI-labelled feature does not by itself establish that a trained machine-learning model is deployed. Estimation accuracy should be validated against measured vehicle performance and road tests.
 
 ## 🔩 5. Hardware Requirements
 
