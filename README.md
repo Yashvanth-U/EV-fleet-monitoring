@@ -408,18 +408,18 @@ The gallery follows the order of the screenshots in the project demonstration PD
 </tr>
 <tr>
 <td align="center"><b>Battery Analytics and Performance Graphs</b><br><img src="screenshots/owner/09_owner_battery_monitoring_details.png" width="100%" alt="Battery details and range estimation"></td>
-<td align="center"><b>Additional Battery Analytics</b><br><img src="screenshots/owner/10_battery_analytics.png" width="100%" alt="Battery analytics and performance graphs"></td>
+<td align="center"><b>Load Monitoring</b><br><img src="screenshots/owner/10_battery_analytics.png" width="100%" alt="Battery analytics and performance graphs"></td>
 </tr>
 <tr>
-<td align="center"><b>Load Monitoring</b><br><img src="screenshots/owner/11_load_monitoring.png" width="100%" alt="Vehicle load monitoring"></td>
-<td align="center"><b>Route Optimization</b><br><img src="screenshots/owner/12_route_optimization.png" width="100%" alt="Route optimization"></td>
+<td align="center"><b>Route Optimization</b><br><img src="screenshots/owner/11_load_monitoring.png" width="100%" alt="Vehicle load monitoring"></td>
+<td align="center"><b>Fleet Alerts</b><br><img src="screenshots/owner/12_route_optimization.png" width="100%" alt="Route optimization"></td>
 </tr>
 <tr>
-<td align="center"><b>Fleet Alerts</b><br><img src="screenshots/owner/13_alerts.png" width="100%" alt="Fleet alerts"></td>
-<td align="center"><b>Fleet Analytics</b><br><img src="screenshots/owner/14_analytics.png" width="100%" alt="Fleet analytics"></td>
+<td align="center"><b>Fleet Analytics</b><br><img src="screenshots/owner/13_alerts.png" width="100%" alt="Fleet alerts"></td>
+<td align="center"><b>Owner Settings</b><br><img src="screenshots/owner/14_analytics.png" width="100%" alt="Fleet analytics"></td>
 </tr>
 <tr>
-<td align="center"><b>Owner Settings</b><br><img src="screenshots/owner/15_owner_settings.png" width="100%" alt="Owner settings"></td>
+<td align="center"><b>EV User Login (User Portal)</b><br><img src="screenshots/owner/15_owner_settings.png" width="100%" alt="Owner settings"></td>
 <td></td>
 </tr>
 </table>
