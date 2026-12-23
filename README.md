@@ -414,17 +414,17 @@ The following images document the owner portal, EV user portal, ESP32 firmware, 
 
 ![Live vehicle tracking and charging-station view](06_owner_live_vehicle_tracking.png)
 
-**Battery monitoring details**
+**Battery monitoring**
 
 ![Battery monitoring details](07_owner_live_tracking_charging_station_details.png)
 
-**Battery monitoring overview**
+**Battery details and range estimation**
 
 ![Battery monitoring overview](08_owner_battery_monitoring_overview.png)
 
-**Battery details and range estimation**
+**Battery monitoring overview**
 
-![Battery details and range estimation](09_owner_battery_details_and_range_estimation.png)
+![Battery monitoring overview](09_owner_battery_details_and_range_estimation.png)
 
 **Load monitoring**
 
@@ -446,11 +446,11 @@ The following images document the owner portal, EV user portal, ESP32 firmware, 
 
 ![Owner settings](14_owner_fleet_alert_details.png)
 
-**Owner portal additional analytics view**
+**EV user login (user portal)**
 
 ![Owner portal additional analytics view](15_owner_fleet_analytics.png)
 
-**Owner settings screen**
+**Additional owner portal screen**
 
 ![Owner settings screen](16_owner_settings.png)
 
