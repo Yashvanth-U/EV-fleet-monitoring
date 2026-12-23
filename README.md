@@ -387,121 +387,121 @@ The troubleshooting process provided practical experience in:
 
 The screenshots below are arranged in the order a reviewer can follow the application: owner portal, EV user portal, embedded firmware, cloud database and physical prototype.
 
-> **Image upload note:** The image files are supplied in [EV_Fleet_GitHub_Screenshots.zip](https://github.com/Yashvanth-U/EV-fleet-monitoring). Extract the ZIP in the repository root and upload/commit the included `assets/` folder. The paths below are the exact paths in that ZIP.
+> **Image upload note:** The screenshots and prototype photos have been uploaded to the repository in the `screenshots/` and `hardware/` folders. The image paths below point to those uploaded files.
 
 ### 15.1 Owner Portal
 
 **Owner login**
 
-![Owner login](assets/screenshots/owner/01_login_owner.png)
+![Owner login](screenshots/owner/01_login_owner.png)
 
 **Fleet dashboard**
 
-![Owner fleet dashboard](assets/screenshots/owner/02_owner_dashboard.png)
+![Owner fleet dashboard](screenshots/owner/02_owner_dashboard.png)
 
 **Fleet status and quick actions**
 
-![Fleet status](assets/screenshots/owner/03_owner_dashboard_fleet_status.png)
+![Fleet status](screenshots/owner/03_owner_dashboard_fleet_status.png)
 
 **Dashboard alerts and route overview**
 
-![Dashboard alerts](assets/screenshots/owner/04_owner_dashboard_alerts.png)
+![Dashboard alerts](screenshots/owner/04_owner_dashboard_alerts.png)
 
 **Vehicle management**
 
-![Vehicle management](assets/screenshots/owner/05_vehicle_management.png)
+![Vehicle management](screenshots/owner/05_vehicle_management.png)
 
 **Live vehicle tracking**
 
-![Owner live tracking](assets/screenshots/owner/06_owner_live_tracking.png)
+![Owner live tracking](screenshots/owner/06_owner_live_tracking.png)
 
 **Nearby charging-station details**
 
-![Charging station details](assets/screenshots/owner/07_owner_live_tracking_charger_details.png)
+![Charging station details](screenshots/owner/07_owner_live_tracking_charger_details.png)
 
 **Battery monitoring**
 
-![Owner battery monitoring](assets/screenshots/owner/08_owner_battery_monitoring.png)
+![Owner battery monitoring](screenshots/owner/08_owner_battery_monitoring.png)
 
 **Battery details and range estimation**
 
-![Owner battery details](assets/screenshots/owner/09_owner_battery_monitoring_details.png)
+![Owner battery details](screenshots/owner/09_owner_battery_monitoring_details.png)
 
 **Battery analytics and performance graphs**
 
-![Battery analytics](assets/screenshots/owner/10_battery_analytics.png)
+![Battery analytics](screenshots/owner/10_battery_analytics.png)
 
 **Load monitoring**
 
-![Load monitoring](assets/screenshots/owner/11_load_monitoring.png)
+![Load monitoring](screenshots/owner/11_load_monitoring.png)
 
 **AI route optimization**
 
-![Route optimization](assets/screenshots/owner/12_route_optimization.png)
+![Route optimization](screenshots/owner/12_route_optimization.png)
 
 **Fleet alerts**
 
-![Fleet alerts](assets/screenshots/owner/13_alerts.png)
+![Fleet alerts](screenshots/owner/13_alerts.png)
 
 **Fleet analytics**
 
-![Fleet analytics](assets/screenshots/owner/14_analytics.png)
+![Fleet analytics](screenshots/owner/14_analytics.png)
 
 **Owner settings and notification preferences**
 
-![Owner settings](assets/screenshots/owner/15_owner_settings.png)
+![Owner settings](screenshots/owner/15_owner_settings.png)
 
 ### 15.2 EV User Portal
 
 **EV user login**
 
-![EV user login](assets/screenshots/user/16_user_login.png)
+![EV user login](screenshots/user/16_user_login.png)
 
 **Individual vehicle dashboard**
 
-![EV user dashboard](assets/screenshots/user/17_user_dashboard.png)
+![EV user dashboard](screenshots/user/17_user_dashboard.png)
 
 **User live location tracking**
 
-![User live tracking](assets/screenshots/user/18_user_live_tracking.png)
+![User live tracking](screenshots/user/18_user_live_tracking.png)
 
 **User battery monitoring**
 
-![User battery monitoring](assets/screenshots/user/19_user_battery_monitoring.png)
+![User battery monitoring](screenshots/user/19_user_battery_monitoring.png)
 
 **Battery details and estimated range**
 
-![User battery details](assets/screenshots/user/20_user_battery_details.png)
+![User battery details](screenshots/user/20_user_battery_details.png)
 
 **Route planning and charging information**
 
-![User route and charging](assets/screenshots/user/21_user_route_charging.png)
+![User route and charging](screenshots/user/21_user_route_charging.png)
 
 ### 15.3 ESP32 Firmware and Serial Output
 
 **Arduino Serial Monitor sensor readings**
 
-![Arduino Serial Monitor](assets/screenshots/arduino/22_arduino_serial_monitor.png)
+![Arduino Serial Monitor](screenshots/arduino/22_arduino_serial_monitor.png)
 
 **Arduino firmware and output**
 
-![Arduino firmware](assets/screenshots/arduino/23_arduino_code_and_output.png)
+![Arduino firmware](screenshots/arduino/23_arduino_code_and_output.png)
 
 ### 15.4 Firebase Cloud Firestore
 
 The Firestore screenshot shows the EV-01 vehicle document and telemetry fields stored in the cloud database.
 
-![Firebase Firestore EV-01](assets/screenshots/firebase/24_firebase_firestore.png)
+![Firebase Firestore EV-01](screenshots/firebase/24_firebase_firestore.png)
 
 ### 15.5 Physical Prototype
 
 **Hardware prototype – top view**
 
-![EV Fleet hardware prototype](assets/hardware/25_hardware_prototype.png)
+![EV Fleet hardware prototype](hardware/25_hardware_prototype.png)
 
 **Complete project demonstration setup**
 
-![Complete EV Fleet setup](assets/hardware/26_complete_project_setup.png)
+![Complete EV Fleet setup](hardware/26_complete_project_setup.png)
 
 ## ⚙️ 16. Installation and Execution
 
