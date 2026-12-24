@@ -718,3 +718,6 @@ The system establishes a foundation for further development of intelligent, conn
 **Developed by:** Electronics and Communication Engineering Students
 
 **Institution:** SJC Institute of Technology, Chickballapur, Karnataka, India.
+## Project Contribution
+
+Sai Shreeja M. P. – Team Leader: Project coordination, ESP32-based hardware integration, battery monitoring and system development.
