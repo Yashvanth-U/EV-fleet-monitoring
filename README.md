@@ -686,6 +686,7 @@ EV-fleet-monitoring/
 
 | Name | Role |
 |---|---|
+| Dr. Pranjala Tiwari | Project Guide |
 | [Sai Shreeja M. P.](https://github.com/SaiShreejaMP-2005) | Team Leader |
 | Shalini M. | Team Member |
 | Varsha N. V. | Team Member |
