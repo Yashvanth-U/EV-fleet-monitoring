@@ -7,6 +7,19 @@
 </p>
 
 ---
+## 👨‍💻 My Role: Team Member
+
+This is our ECE major project at SJC Institute of Technology. This repository contains the project developed collaboratively by our team.
+
+### My Contributions
+- Contributed to project development and implementation.
+- Worked on Flutter application development and dashboard integration.
+- Contributed to Firebase integration and data management.
+- Supported overall system integration and project documentation.
+
+**Team Leader:** Sai Shreeja M. P.  
+**Team:** Shalini M., Varsha N. V., Yashvanth U.  
+**Guide:** Dr. Pranjala Tiwari
 
 ##  1. Project Overview
 
@@ -719,6 +732,3 @@ The system establishes a foundation for further development of intelligent, conn
 **Developed by:** Electronics and Communication Engineering Students
 
 **Institution:** SJC Institute of Technology, Chickballapur, Karnataka, India.
-## Project Contribution
-
-Sai Shreeja M. P. – Team Leader: Project coordination, ESP32-based hardware integration, battery monitoring and system development.
